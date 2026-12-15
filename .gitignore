@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/main.ps1
+!/version2.ps1
+!/market.py
+!/check.ps1
+!/AI股票助手.cmd
+!/Launcher.cs
+!/README.md
+!/LICENSE
